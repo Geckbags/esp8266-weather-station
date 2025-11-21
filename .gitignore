@@ -1,0 +1,43 @@
+# Arduino build files
+*.hex
+*.eep
+*.elf
+*.map
+
+# ESP8266 specific
+*.bin
+
+# Configuration files with credentials (DO NOT COMMIT!)
+config.h
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.old
+*_backup.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# Logs
+*.log
